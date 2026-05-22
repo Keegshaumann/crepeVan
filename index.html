@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Crêpe Van — Loaded Crêpes, Belgian Waffles & Thick Milkshakes | Joburg &amp; Pretoria</title>
+<meta name="description" content="The Crêpe Van serves loaded crêpes, golden Belgian waffles, thick milkshakes and sundaes in Randpark Ridge (Joburg) and Moreleta Park (Pretoria). Where every bite is rich, indulgent and made to be remembered." />
+<meta name="theme-color" content="#eb1c24" />
+
+<!-- Social sharing -->
+<meta property="og:title" content="The Crêpe Van — Desserts Made to Be Remembered" />
+<meta property="og:description" content="Loaded crêpes, golden Belgian waffles & thick milkshakes. Two sweet spots in Joburg & Pretoria." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="images/slider1.jpg" />
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%23eb1c24'/%3E%3Ctext x='50' y='72' font-size='62' font-family='Georgia,serif' font-style='italic' font-weight='700' fill='%23fff' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E" />
+
+<!-- Fonts: Fraunces (warm indulgent display serif) + Hanken Grotesk (clean body) -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,500;1,9..144,600&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- grain overlay -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ░░░ ANNOUNCEMENT BAR ░░░ -->
+<div class="topbar">
+  <div class="topbar__track">
+    <span>Now delivering with Uber&nbsp;Eats &amp; Mr&nbsp;D</span>
+    <span class="dot">✦</span>
+    <span>Two sweet spots — Randpark Ridge &amp; Moreleta Park</span>
+    <span class="dot">✦</span>
+    <span>Bring your sweet tooth</span>
+    <span class="dot">✦</span>
+    <span>Now delivering with Uber&nbsp;Eats &amp; Mr&nbsp;D</span>
+    <span class="dot">✦</span>
+    <span>Two sweet spots — Randpark Ridge &amp; Moreleta Park</span>
+    <span class="dot">✦</span>
+    <span>Bring your sweet tooth</span>
+    <span class="dot">✦</span>
+  </div>
+</div>
+
+<!-- ░░░ NAV ░░░ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#home" class="nav__brand" aria-label="The Crêpe Van — home">
+      <img src="images/logo.png" alt="The Crêpe Van" class="nav__logo" />
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#locations">Locations</a>
+      <a href="#franchise">Franchise</a>
+      <a href="#order" class="nav__cta">Order Online</a>
+    </nav>
+
+    <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!-- ░░░ HERO ░░░ -->
+<section class="hero" id="home">
+  <div class="hero__halftone" aria-hidden="true"></div>
+  <span class="sprinkle sprinkle--1" aria-hidden="true">✦</span>
+  <span class="sprinkle sprinkle--2" aria-hidden="true">✶</span>
+  <span class="sprinkle sprinkle--3" aria-hidden="true">✦</span>
+
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow reveal">Crêpes · Waffles · Shakes · Sundaes</p>
+      <h1 class="hero__title reveal">
+        Every bite,
+        <span class="hero__title-script">rich &amp; indulgent</span>
+        — made to be remembered.
+      </h1>
+      <p class="hero__lead reveal">
+        From golden Belgian waffles and loaded crêpes to thick, chocolate-swirled
+        milkshakes — we don't just serve desserts. We create moments worth craving.
+      </p>
+      <div class="hero__actions reveal">
+        <a href="#menu" class="btn btn--primary">View the Menu</a>
+        <a href="#order" class="btn btn--ghost">Order Online</a>
+      </div>
+      <ul class="hero__facts reveal">
+        <li><strong>2</strong><span>Sweet spots</span></li>
+        <li><strong>14</strong><span>Crêpe flavours</span></li>
+        <li><strong>13</strong><span>Thick shakes</span></li>
+      </ul>
+    </div>
+
+    <div class="hero__media reveal">
+      <div class="hero__frame">
+        <img src="images/slider1.jpg" alt="A spread of loaded crêpes, a strawberry waffle and thick milkshakes from The Crêpe Van" />
+      </div>
+
+      <!-- rotating badge -->
+      <div class="spin" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs>
+            <path id="ring" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0" />
+          </defs>
+          <g class="spin__ring">
+            <text>
+              <textPath href="#ring" startOffset="0">
+                ✦ FRESHLY MADE TO ORDER ✦ DESSERTS DONE RIGHT&nbsp;
+              </textPath>
+            </text>
+          </g>
+        </svg>
+        <div class="spin__core">
+          <!-- friendly red van -->
+          <svg viewBox="0 0 120 84" class="van">
+            <ellipse cx="60" cy="79" rx="46" ry="4" fill="rgba(0,0,0,.16)"/>
+            <path d="M14 30c0-6 4-10 10-10h54c8 0 14 4 20 12l12 16c2 3 3 6 3 10v6c0 4-3 7-7 7H18c-4 0-7-3-7-7V32z" fill="#eb1c24"/>
+            <path d="M14 30c0-6 4-10 10-10h54c8 0 14 4 20 12l12 16H14V30z" fill="#ff3d44"/>
+            <rect x="22" y="28" width="26" height="16" rx="4" fill="#fff3df"/>
+            <path d="M78 24c5 0 9 3 13 8l9 12H72V24h6z" fill="#fff3df"/>
+            <rect x="14" y="49" width="92" height="6" fill="#fbeedb"/>
+            <circle cx="100" cy="44" r="3.4" fill="#e8a33d"/>
+            <circle cx="36" cy="70" r="11" fill="#2a1a12"/>
+            <circle cx="36" cy="70" r="4" fill="#fbeedb"/>
+            <circle cx="86" cy="70" r="11" fill="#2a1a12"/>
+            <circle cx="86" cy="70" r="4" fill="#fbeedb"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░ MARQUEE ░░░ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Loaded Crêpes</span><span class="star">✺</span>
+    <span>Belgian Waffles</span><span class="star">✺</span>
+    <span>Thick Milkshakes</span><span class="star">✺</span>
+    <span>Sundaes</span><span class="star">✺</span>
+    <span>Crêpe Cones</span><span class="star">✺</span>
+    <span>Loaded Crêpes</span><span class="star">✺</span>
+    <span>Belgian Waffles</span><span class="star">✺</span>
+    <span>Thick Milkshakes</span><span class="star">✺</span>
+    <span>Sundaes</span><span class="star">✺</span>
+    <span>Crêpe Cones</span><span class="star">✺</span>
+  </div>
+</div>
+
+<!-- ░░░ MENU ░░░ -->
+<section class="menu section" id="menu">
+  <div class="awning" aria-hidden="true"></div>
+  <div class="wrap">
+    <header class="section__head">
+      <p class="eyebrow eyebrow--center reveal">The good stuff</p>
+      <h2 class="section__title reveal">The Menu</h2>
+      <p class="section__sub reveal">
+        Crêpes served fresh in our signature <em>Crêpe Cone</em>, crisp Belgian
+        waffles and milkshakes thick enough to stand a spoon in.
+      </p>
+    </header>
+
+    <div class="tabs reveal" id="menuTabs" role="tablist" aria-label="Menu categories">
+      <button class="tab is-active" role="tab" aria-selected="true" data-target="crepes">Crêpes</button>
+      <button class="tab" role="tab" aria-selected="false" data-target="waffles">Waffles</button>
+      <button class="tab" role="tab" aria-selected="false" data-target="shakes">Milkshakes</button>
+      <button class="tab" role="tab" aria-selected="false" data-target="extras">Toppings &amp; Extras</button>
+    </div>
+
+    <!-- CRÊPES -->
+    <div class="menu-panel is-active" id="panel-crepes" data-panel="crepes">
+      <p class="menu-panel__note">Prices shown as <strong>on its own</strong> / <strong>with cream or ice cream</strong>.</p>
+      <div class="menu-grid">
+        <article class="m-item"><div class="m-item__row"><h3>Original</h3><span class="lead"></span><span class="m-item__price">R35 <i>/ R48</i></span></div><p>Treacle sugar, cinnamon &amp; a squeeze of lemon.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Bacon &amp; Maple Syrup</h3><span class="lead"></span><span class="m-item__price">R60</span></div><p>Crispy bacon bits covered in maple syrup.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Breakfast</h3><span class="lead"></span><span class="m-item__price">R70</span></div><p>Egg, bacon &amp; melted cheese.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Nutella</h3><span class="lead"></span><span class="m-item__price">R60 <i>/ R73</i></span></div><p>Generously filled with Nutella.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Strawberry &amp; Nutella</h3><span class="lead"></span><span class="m-item__price">R75 <i>/ R88</i></span></div><p>Fresh strawberries &amp; Nutella.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Banana &amp; Nutella</h3><span class="lead"></span><span class="m-item__price">R75 <i>/ R88</i></span></div><p>Sliced banana &amp; Nutella.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Peanut Butter &amp; Banana</h3><span class="lead"></span><span class="m-item__price">R70 <i>/ R83</i></span></div><p>Smooth peanut butter &amp; banana.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Sweetie Pie</h3><span class="lead"></span><span class="m-item__price">R75 <i>/ R88</i></span></div><p>Chocolate sauce, crushed biscuit &amp; marshmallow fluff.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Oreo Cookies &amp; Cream</h3><span class="lead"></span><span class="m-item__price">R75 <i>/ R88</i></span></div><p>Crushed Oreos &amp; chocolate sauce.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Chocolate Brownie</h3><span class="lead"></span><span class="m-item__price">R75 <i>/ R88</i></span></div><p>Chocolate brownie drizzled with chocolate sauce.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Banoffee</h3><span class="lead"></span><span class="m-item__price">R75 <i>/ R88</i></span></div><p>Caramel, banana &amp; crushed biscuits.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Peppermint Crumble</h3><span class="lead"></span><span class="m-item__price">R75 <i>/ R88</i></span></div><p>Caramel, Peppermint Crisp &amp; crushed biscuits.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Apple Strudel</h3><span class="lead"></span><span class="m-item__price">R75 <i>/ R88</i></span></div><p>Apple strudel, raisins &amp; cinnamon.</p></article>
+        <article class="m-item m-item--new"><div class="m-item__row"><h3>Lotus Biscoff <span class="tag">New</span></h3><span class="lead"></span><span class="m-item__price">R80 <i>/ R93</i></span></div><p>Biscoff spread &amp; Biscoff biscuits.</p></article>
+      </div>
+    </div>
+
+    <!-- WAFFLES -->
+    <div class="menu-panel" id="panel-waffles" data-panel="waffles">
+      <p class="menu-panel__note">Crisp Belgian waffles. Prices shown as <strong>on its own</strong> / <strong>with cream or ice cream</strong>.</p>
+      <div class="menu-grid">
+        <article class="m-item"><div class="m-item__row"><h3>Plain</h3><span class="lead"></span><span class="m-item__price">R45 <i>/ R58</i></span></div><p>Crisp Belgian waffle dusted with icing sugar.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Bacon &amp; Maple Syrup</h3><span class="lead"></span><span class="m-item__price">R60</span></div><p>Filled with bacon bits &amp; covered in maple syrup.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Nutella</h3><span class="lead"></span><span class="m-item__price">R60 <i>/ R73</i></span></div><p>Topped with lashings of Nutella.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Strawberry &amp; Nutella</h3><span class="lead"></span><span class="m-item__price">R75 <i>/ R88</i></span></div><p>Fresh strawberries &amp; Nutella.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Banana &amp; Nutella</h3><span class="lead"></span><span class="m-item__price">R75 <i>/ R88</i></span></div><p>Sliced banana &amp; Nutella.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Peanut Butter &amp; Banana</h3><span class="lead"></span><span class="m-item__price">R70 <i>/ R83</i></span></div><p>Peanut butter &amp; banana.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Sweetie Pie</h3><span class="lead"></span><span class="m-item__price">R70 <i>/ R83</i></span></div><p>Chocolate sauce, crushed biscuit &amp; marshmallow fluff.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Oreo Cookies &amp; Cream</h3><span class="lead"></span><span class="m-item__price">R75 <i>/ R88</i></span></div><p>Crushed Oreos drizzled with chocolate sauce.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Chocolate Brownie</h3><span class="lead"></span><span class="m-item__price">R75 <i>/ R88</i></span></div><p>Chocolate brownie drizzled with chocolate sauce.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Banoffee</h3><span class="lead"></span><span class="m-item__price">R75 <i>/ R88</i></span></div><p>Caramel, banana &amp; crushed biscuits.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Peppermint Crumble</h3><span class="lead"></span><span class="m-item__price">R75 <i>/ R88</i></span></div><p>Caramel, Peppermint Crisp &amp; crushed biscuits.</p></article>
+        <article class="m-item"><div class="m-item__row"><h3>Apple Strudel</h3><span class="lead"></span><span class="m-item__price">R75 <i>/ R88</i></span></div><p>Apple strudel, raisins &amp; cinnamon.</p></article>
+        <article class="m-item m-item--new"><div class="m-item__row"><h3>Lotus Biscoff <span class="tag">New</span></h3><span class="lead"></span><span class="m-item__price">R80 <i>/ R93</i></span></div><p>Biscoff spread &amp; Biscoff biscuits.</p></article>
+      </div>
+    </div>
+
+    <!-- SHAKES -->
+    <div class="menu-panel" id="panel-shakes" data-panel="shakes">
+      <p class="menu-panel__note">Thick, hand-spun milkshakes — finished with cream.</p>
+      <div class="menu-grid">
+        <article class="m-item"><div class="m-item__row"><h3>Peanut Butter</h3><span class="lead"></span><span class="m-item__price">R65</span></div></article>
+        <article class="m-item"><div class="m-item__row"><h3>Fudge Ripple</h3><span class="lead"></span><span class="m-item__price">R68</span></div></article>
+        <article class="m-item"><div class="m-item__row"><h3>Crème Caramel</h3><span class="lead"></span><span class="m-item__price">R68</span></div></article>
+        <article class="m-item"><div class="m-item__row"><h3>Coffee</h3><span class="lead"></span><span class="m-item__price">R65</span></div></article>
+        <article class="m-item"><div class="m-item__row"><h3>Coffee, Cookies &amp; Cream</h3><span class="lead"></span><span class="m-item__price">R68</span></div></article>
+        <article class="m-item"><div class="m-item__row"><h3>Ferrero Rocher</h3><span class="lead"></span><span class="m-item__price">R70</span></div></article>
+        <article class="m-item"><div class="m-item__row"><h3>Lotus Biscoff</h3><span class="lead"></span><span class="m-item__price">R70</span></div></article>
+        <article class="m-item m-item--new"><div class="m-item__row"><h3>Peppermint Aero <span class="tag">New</span></h3><span class="lead"></span><span class="m-item__price">R68</span></div></article>
+        <article class="m-item"><div class="m-item__row"><h3>Chocolate</h3><span class="lead"></span><span class="m-item__price">R65</span></div></article>
+        <article class="m-item"><div class="m-item__row"><h3>Bar One</h3><span class="lead"></span><span class="m-item__price">R65</span></div></article>
+        <article class="m-item"><div class="m-item__row"><h3>Milkybar</h3><span class="lead"></span><span class="m-item__price">R65</span></div></article>
+        <article class="m-item"><div class="m-item__row"><h3>Milk Tart</h3><span class="lead"></span><span class="m-item__price">R68</span></div></article>
+        <article class="m-item"><div class="m-item__row"><h3>Milo</h3><span class="lead"></span><span class="m-item__price">R65</span></div></article>
+      </div>
+    </div>
+
+    <!-- EXTRAS -->
+    <div class="menu-panel" id="panel-extras" data-panel="extras">
+      <div class="extras">
+        <div class="extras__card">
+          <h3 class="extras__title">Toppings <span class="extras__price">R15 each</span></h3>
+          <ul class="extras__list">
+            <li>Nestlé Bar One</li><li>Cadbury Flake</li><li>Cadbury Crunchie</li>
+            <li>Cream Caramel Toffee</li><li>Oreo Biscuits</li><li>Nestlé Kit Kat</li>
+            <li>Milk Bottles</li><li>Mini Marshmallows</li><li>Nestlé Peppermint Crisp</li>
+            <li>Smarties</li><li>Speckled Eggs</li>
+          </ul>
+        </div>
+        <div class="extras__card">
+          <h3 class="extras__title">Sauces <span class="extras__price">R18 each</span></h3>
+          <ul class="extras__list">
+            <li>Nestlé Bar One</li><li>Nestlé Caramel Treat</li>
+            <li>Nutella Choc Hazelnut Spread</li><li>Chocolate Fudge</li>
+            <li>Nestlé Peppermint Crisp</li>
+          </ul>
+        </div>
+        <div class="extras__card extras__card--cones">
+          <h3 class="extras__title">Ice Cream</h3>
+          <ul class="extras__cones">
+            <li><span>Wafer Cone</span><b>R16</b></li>
+            <li><span>Sugar Cone</span><b>R22</b></li>
+            <li><span>Cup</span><b>R25</b></li>
+            <li><span>Chocolate / Caramel Crunch Dip</span><b>R15</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-foot reveal">
+      <a href="The-Crepe-Van-Menu.pdf" class="btn btn--primary" target="_blank" rel="noopener">Download Full Menu (PDF)</a>
+      <p>Menu &amp; prices subject to change. Last updated 2026.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░ GALLERY ░░░ -->
+<section class="gallery section" id="gallery">
+  <div class="wrap">
+    <header class="section__head">
+      <p class="eyebrow eyebrow--center eyebrow--cream reveal">Feast your eyes</p>
+      <h2 class="section__title section__title--cream reveal">Straight Off the Griddle</h2>
+    </header>
+    <div class="gallery__grid">
+      <figure class="g-item g-item--tall reveal"><img src="images/strawberry-nutella-waffle.jpg" alt="Belgian waffle topped with fresh strawberries and Nutella" loading="lazy" /></figure>
+      <figure class="g-item reveal"><img src="images/banana-crepe.jpg" alt="Loaded banana crêpe drizzled with chocolate" loading="lazy" /></figure>
+      <figure class="g-item reveal"><img src="images/ferrero-milkshake.jpg" alt="Ferrero Rocher milkshake topped with cream" loading="lazy" /></figure>
+      <figure class="g-item g-item--wide reveal"><img src="images/combo2.jpg" alt="A combo of crêpes, waffles and milkshakes from The Crêpe Van" loading="lazy" /></figure>
+      <figure class="g-item reveal"><img src="images/peppermint-waffle.jpg" alt="Peppermint Crisp waffle" loading="lazy" /></figure>
+      <figure class="g-item g-item--tall reveal"><img src="images/choc-brownie.jpg" alt="Chocolate brownie crêpe" loading="lazy" /></figure>
+      <figure class="g-item reveal"><img src="images/aero-milkshake.jpg" alt="Peppermint Aero milkshake" loading="lazy" /></figure>
+      <figure class="g-item reveal"><img src="images/sundaes.jpg" alt="Ice cream sundaes" loading="lazy" /></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░ LOCATIONS ░░░ -->
+<section class="locations section" id="locations">
+  <div class="wrap">
+    <header class="section__head">
+      <p class="eyebrow eyebrow--center reveal">Come find us</p>
+      <h2 class="section__title reveal">Two Sweet Spots</h2>
+      <p class="section__sub reveal">Come find us, bring your sweet tooth, and let's make today delicious.</p>
+    </header>
+
+    <div class="loc-grid">
+      <article class="loc-card reveal">
+        <div class="loc-card__media">
+          <img src="images/location-jhb.jpg" alt="The Crêpe Van at Eagle's Landing, Randpark Ridge" loading="lazy" />
+          <span class="loc-card__pin">Johannesburg</span>
+        </div>
+        <div class="loc-card__body">
+          <h3>Eagle's Landing</h3>
+          <p class="loc-card__addr">Eagle's Landing Shopping Centre,<br />Christiaan de Wet Rd, Randpark Ridge, 2169</p>
+          <dl class="hours">
+            <div><dt>Mon – Fri</dt><dd>10:30 – 17:30</dd></div>
+            <div><dt>Saturday</dt><dd>08:30 – 17:00</dd></div>
+            <div><dt>Sunday</dt><dd>09:00 – 16:00</dd></div>
+          </dl>
+          <div class="loc-card__actions">
+            <a href="tel:+27117947295" class="btn btn--small btn--primary">011 794 7295</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Eagle%27s+Landing+Shopping+Centre+Randpark+Ridge" class="btn btn--small btn--ghost" target="_blank" rel="noopener">Get Directions</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="loc-card reveal">
+        <div class="loc-card__media">
+          <img src="images/location-pretoria.jpg" alt="The Crêpe Van at The Village, Moreleta Park" loading="lazy" />
+          <span class="loc-card__pin">Pretoria</span>
+        </div>
+        <div class="loc-card__body">
+          <h3>Moreleta Park</h3>
+          <p class="loc-card__addr">The Village Shopping Centre,<br />Wekker Rd, Moreleta Park, 0044</p>
+          <dl class="hours">
+            <div><dt>Mon – Thu</dt><dd>10:00 – 20:00</dd></div>
+            <div><dt>Fri – Sat</dt><dd>10:00 – 21:00</dd></div>
+            <div><dt>Sunday</dt><dd>10:00 – 20:00</dd></div>
+          </dl>
+          <div class="loc-card__actions">
+            <a href="tel:+27109005224" class="btn btn--small btn--primary">010 900 5224</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=The+Village+Shopping+Centre+Wekker+Rd+Moreleta+Park" class="btn btn--small btn--ghost" target="_blank" rel="noopener">Get Directions</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░ ORDER ONLINE ░░░ -->
+<section class="order section" id="order">
+  <div class="wrap">
+    <div class="order__inner">
+      <div class="order__copy reveal">
+        <p class="eyebrow">Can't make it in?</p>
+        <h2 class="section__title">Delivered to Your Door</h2>
+        <p class="section__sub">Get your favourite dessert delivered while it's still warm. Order through your go-to app.</p>
+      </div>
+      <div class="order__cards">
+        <!-- TODO: replace # with your exact Uber Eats store link -->
+        <a href="https://www.ubereats.com/za" class="order-card order-card--uber reveal" target="_blank" rel="noopener">
+          <span class="order-card__label">Order with</span>
+          <span class="order-card__brand">Uber Eats</span>
+          <span class="order-card__go">Open app →</span>
+        </a>
+        <!-- TODO: replace # with your exact Mr D store link -->
+        <a href="https://www.mrdfood.com" class="order-card order-card--mrd reveal" target="_blank" rel="noopener">
+          <span class="order-card__label">Order with</span>
+          <span class="order-card__brand">Mr D</span>
+          <span class="order-card__go">Open app →</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░ FRANCHISE ░░░ -->
+<section class="franchise section" id="franchise">
+  <div class="franchise__halftone" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="franchise__inner">
+      <div class="franchise__copy reveal">
+        <p class="eyebrow eyebrow--cream eyebrow--center">Own a Crêpe Van</p>
+        <h2 class="section__title section__title--cream">Bring the Sweet Life to Your City</h2>
+        <p class="franchise__lead">
+          The Crêpe Van is growing. If you'd like to find out more about our
+          franchise opportunities, get in touch — we'll tell you everything
+          you need to know.
+        </p>
+        <ul class="franchise__points">
+          <li>Proven, crowd-pleasing dessert concept</li>
+          <li>Compact footprint — kiosks &amp; shopping centres</li>
+          <li>Full menu, branding &amp; setup support</li>
+        </ul>
+        <div class="franchise__actions">
+          <a href="mailto:info@thecrepevan.co.za?subject=Franchise%20Enquiry" class="btn btn--cream">Email Us About Franchising</a>
+          <a href="tel:+27117947295" class="btn btn--ghost-cream">011 794 7295</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ░░░ FOOTER ░░░ -->
+<footer class="footer" id="contact">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <img src="images/logo.png" alt="The Crêpe Van" class="footer__logo" />
+        <p class="footer__tag">Where every bite is rich, indulgent and made to be remembered.</p>
+        <div class="footer__social">
+          <a href="https://www.facebook.com/thecrepevansa" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5H17V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.6V13h2.7v8h3.2z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/thecrepevansa/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c-2.7 0-3 0-4.1.06-1.1.05-1.8.22-2.5.48a5 5 0 0 0-1.8 1.18A5 5 0 0 0 2.4 5.5c-.26.65-.43 1.4-.48 2.5C1.86 9.1 1.85 9.4 1.85 12s0 2.9.07 4c.05 1.1.22 1.85.48 2.5a5 5 0 0 0 1.18 1.8 5 5 0 0 0 1.8 1.18c.7.26 1.4.43 2.5.48 1.1.06 1.4.06 4.1.06s3 0 4.1-.06c1.1-.05 1.85-.22 2.5-.48a5.3 5.3 0 0 0 3-3c.26-.65.43-1.4.48-2.5.06-1.1.07-1.4.07-4s0-2.9-.07-4c-.05-1.1-.22-1.85-.48-2.5a5 5 0 0 0-1.18-1.8 5 5 0 0 0-1.8-1.18c-.65-.26-1.4-.43-2.5-.48C15 2 14.7 2 12 2zm0 1.8c2.65 0 2.96.01 4 .06 1 .05 1.5.22 1.86.36.47.18.8.4 1.15.75.35.35.57.68.75 1.15.14.36.31.86.36 1.86.05 1.05.06 1.36.06 4s-.01 2.96-.06 4c-.05 1-.22 1.5-.36 1.86-.18.47-.4.8-.75 1.15-.35.35-.68.57-1.15.75-.36.14-.86.31-1.86.36-1.04.05-1.35.06-4 .06s-2.96-.01-4-.06c-1-.05-1.5-.22-1.86-.36a3.1 3.1 0 0 1-1.15-.75 3.1 3.1 0 0 1-.75-1.15c-.14-.36-.31-.86-.36-1.86-.05-1.04-.06-1.35-.06-4s.01-2.95.06-4c.05-1 .22-1.5.36-1.86.18-.47.4-.8.75-1.15.35-.35.68-.57 1.15-.75.36-.14.86-.31 1.86-.36 1.04-.05 1.35-.06 4-.06zm0 3.06A5.14 5.14 0 1 0 12 17.14 5.14 5.14 0 0 0 12 6.86zm0 8.47A3.33 3.33 0 1 1 12 8.67a3.33 3.33 0 0 1 0 6.66zm5.34-8.67a1.2 1.2 0 1 1-1.2-1.2 1.2 1.2 0 0 1 1.2 1.2z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <p><strong>Eagle's Landing</strong><br />Christiaan de Wet Rd,<br />Randpark Ridge, Johannesburg</p>
+        <p><strong>Moreleta Park</strong><br />Wekker Rd, The Village,<br />Pretoria</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Get in touch</h4>
+        <p><a href="tel:+27117947295">011 794 7295</a> · Joburg</p>
+        <p><a href="tel:+27109005224">010 900 5224</a> · Pretoria</p>
+        <p><a href="mailto:info@thecrepevan.co.za">info@thecrepevan.co.za</a></p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Explore</h4>
+        <nav class="footer__nav" aria-label="Footer">
+          <a href="#menu">Menu</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#locations">Locations</a>
+          <a href="#order">Order Online</a>
+          <a href="#franchise">Franchise</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span id="year">2026</span> The Crêpe Van. All rights reserved.</p>
+      <p>Crafted with sprinkles &amp; chocolate sauce.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#home" class="totop" id="toTop" aria-label="Back to top">↑</a>
+
+<script src="script.js"></script>
+</body>
+</html>
